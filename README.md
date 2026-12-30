@@ -15,10 +15,10 @@ The goal is to understand memory allocation, pointer arithmetic, memory alignmen
 - [x] Memory allocation with `yggs_malloc()`
 - [x] Memory deallocation with `yggs_free()`
 - [x] Zero-initialized allocation with `yggs_calloc()`
-- [ ] Memory resizing with `yggs_realloc()`
+- [x] Memory resizing with `yggs_realloc()`
 - [x] Allocation metadata
 - [x] Basic memory alignment support
-- [ ] Comprehensive test coverage
+- [x] Comprehensive test coverage
 
 ## Project Structure
 
