@@ -1,0 +1,12 @@
+# Compiled binaries
+test_memory
+test_allocation
+notes
+alignment
+
+# Debugging
+core
+core.*
+
+# Object files
+*.o
